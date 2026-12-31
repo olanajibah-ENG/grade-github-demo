@@ -5,6 +5,6 @@ def grade(score):
         return "A"
     if score >= 75:
         return "B"
-    if score >= 60:
+    if score >= 61:
         return "C"
     return "F"
